@@ -6,15 +6,26 @@ body {
 main {
   min-height: 100vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 1rem;
+  padding: 0 1rem;
+  box-sizing: border-box;
+  text-align: center;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+h1 {
+  font-size: 3rem;
   margin: 0;
-  text-align: center;
-  font-size: 4rem;
-  text-transform: uppercase;
+}
+
+p {
+  max-width: 40rem;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.total {
+  font-weight: bold;
 }
