@@ -12,3 +12,7 @@ test("GET /api/v1/status retorna o status da aplicação e do banco", async () =
     opened_connections: 1,
   });
 });
+
+test("GET /api/v1/status responde", async () => {
+  await fetch("http://localhost:3000/api/v1/status");
+});
